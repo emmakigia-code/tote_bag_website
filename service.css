@@ -1,0 +1,40 @@
+.service-list {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.service-item {
+  flex: 1;
+  min-width: 250px;
+}
+
+.service-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* ICON FIX */
+.card-icon img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+/* TEXT */
+.card-title {
+  margin: 0;
+  font-size: 18px;
+}
+
+.card-text {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #555;
+}

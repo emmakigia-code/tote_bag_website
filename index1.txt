@@ -1,0 +1,27 @@
+<?php require_once 'config/database.php'; ?>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TOTS Store 🛒</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <h1>🎉 TOTS SHOE STORE - LIVE!</h1>
+    
+    <div id="products">
+        <?php
+        try {
+            $stmt = $pdo->query("SELECT * FROM products LIMIT 4");
+            while($row = $stmt->fetch()) {
+                echo "<div class='shoe'>";
+                echo "<h3>" . $row['name'] . "</h3>";
+                echo "<p>$" . $row['price'] . "</p>";
+                echo "</div>";
+            }
+        } catch(Exception $e) {
+            echo "<p>❌ Add sample shoes to database first!</p>";
+        }
+        ?>
+    </div>
+</body>
+</html>
